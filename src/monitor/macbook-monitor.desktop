@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor de Atividade
+Name[en]=Activity Monitor
+GenericName=Monitor do Sistema
+Comment=Ver processos, CPU, memória, energia, disco e rede
+Exec=macbook-monitor
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Monitor;Qt;
+Keywords=processos;cpu;memória;tarefas;encerrar;monitor;sistema;htop;ksysguard;
+StartupWMClass=macbook-monitor
